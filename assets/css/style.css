@@ -4,6 +4,21 @@
     border-radius: 100%;
 }
 .header{
-    background-color: brown;
+   /* background-color: brown;
     color: black;
+    border-style: solid;
+    background-color:yellow;
+    border-width: 10px; */
+    /* */
+    /* shorthand property */
+    /*border: 5px solid red;*/
+    /*border-style: solid inset double dashed;
+    border-width: 5px 10px 15px 20px;
+    background-color: red blue black yellow;*/
+    border-bottom: 10px solid red;
+}
+.main- container .hero div h1{
+    /* border: 20px solid black */
+    /* border-left: 80px solid skyblue ; */
+    border-bottom: 10px solid red;
 }
